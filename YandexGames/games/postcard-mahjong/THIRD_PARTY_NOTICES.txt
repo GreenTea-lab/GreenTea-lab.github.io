@@ -296,5 +296,17 @@ https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=38
 https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=39
 Robert Schumann — Of Foreign Lands and Peoples, Op. 15 No. 1. MIDI edition by Ying-Chun Liu.
 https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=354
+Robert Schumann — Träumerei, Op. 15 No. 7. MIDI edition by Ying-Chun Liu.
+https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=504
+Johann Sebastian Bach — Prelude in C major, BWV 846. MIDI edition by Tobias Erbsland.
+https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=5
+Claude Debussy — First Arabesque. MIDI edition by Keith OHara.
+https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1777
+Franz Schubert — Impromptu in G-flat major, D. 899 No. 3. MIDI edition by Ph. Raynaud.
+https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1193
+Franz Schubert — Musical Moment in F minor, D. 780 No. 3. MIDI edition by Claude Chaudron.
+https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1023
+Pyotr Ilyich Tchaikovsky — Old French Song, Op. 39 No. 16. MIDI edition by David McNamara.
+https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=2080
 
 Wind, waves and typing sounds are synthesized from original code.
